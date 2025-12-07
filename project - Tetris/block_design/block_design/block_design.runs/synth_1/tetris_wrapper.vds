@@ -1,0 +1,29 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Sun Dec  7 14:35:33 2025
+# Process ID         : 11988
+# Current directory  : Y:/Soc/project - Tetris/block_design/block_design/block_design.runs/synth_1
+# Command line       : vivado.exe -log tetris_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source tetris_wrapper.tcl
+# Log file           : Y:/Soc/project - Tetris/block_design/block_design/block_design.runs/synth_1/tetris_wrapper.vds
+# Journal file       : Y:/Soc/project - Tetris/block_design/block_design/block_design.runs/synth_1\vivado.jou
+# Running On         : XANDERDESAE6EEE
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : Intel(R) Core(TM) i9-9880H CPU @ 2.30GHz
+# CPU Frequency      : 2304 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 4
+# Host memory        : 6422 MB
+# Swap memory        : 12547 MB
+# Total Virtual      : 18970 MB
+# Available Virtual  : 3871 MB
+#-----------------------------------------------------------
+source tetris_wrapper.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'y:/Soc/project - Tetris/block_design/ip_repo/tetris_hardware_1_0'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/2025.1/Vivado/data/ip'.
+ERROR: [Vivado 12-172] File or Directory 'y:/Soc/project - Tetris/block_design/block_design/block_design.gen/sources_1/testing_project/block_rom.coe' does not exist
+INFO: [Common 17-206] Exiting Vivado at Sun Dec  7 14:35:55 2025...

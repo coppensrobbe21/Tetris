@@ -1,0 +1,371 @@
+
+*** Running vivado
+    with args -log hardware.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source hardware.tcl -notrace
+
+
+
+****** Vivado v2025.1 (64-bit)
+  **** SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Sun Dec  7 21:23:36 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source hardware.tcl -notrace
+Command: link_design -top hardware -part xc7a35tcpg236-1
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Project 1-5699] Read binary netlist with skipMacroContent - 1
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/coppe/Desktop/project - Tetris/hardware/hardware/hardware.gen/sources_1/ip/clock_25MHz/clock_25MHz.dcp' for cell 'clock_25MHz_inst'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/coppe/Desktop/project - Tetris/hardware/hardware/hardware.gen/sources_1/ip/background/background.dcp' for cell 'vga_inst/background_rom_inst'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/coppe/Desktop/project - Tetris/hardware/hardware/hardware.gen/sources_1/ip/block_rom/block_rom.dcp' for cell 'vga_inst/block_rom_inst'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/coppe/Desktop/project - Tetris/hardware/hardware/hardware.gen/sources_1/ip/numbers/numbers.dcp' for cell 'vga_inst/score_rom_inst'
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.061 . Memory (MB): peak = 733.508 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 947 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [c:/Users/coppe/Desktop/project - Tetris/hardware/hardware/hardware.gen/sources_1/ip/clock_25MHz/clock_25MHz_board.xdc] for cell 'clock_25MHz_inst/inst'
+Finished Parsing XDC File [c:/Users/coppe/Desktop/project - Tetris/hardware/hardware/hardware.gen/sources_1/ip/clock_25MHz/clock_25MHz_board.xdc] for cell 'clock_25MHz_inst/inst'
+Parsing XDC File [c:/Users/coppe/Desktop/project - Tetris/hardware/hardware/hardware.gen/sources_1/ip/clock_25MHz/clock_25MHz.xdc] for cell 'clock_25MHz_inst/inst'
+INFO: [Timing 38-35] Done setting XDC timing constraints. [c:/Users/coppe/Desktop/project - Tetris/hardware/hardware/hardware.gen/sources_1/ip/clock_25MHz/clock_25MHz.xdc:54]
+INFO: [Timing 38-2] Deriving generated clocks [c:/Users/coppe/Desktop/project - Tetris/hardware/hardware/hardware.gen/sources_1/ip/clock_25MHz/clock_25MHz.xdc:54]
+Finished Parsing XDC File [c:/Users/coppe/Desktop/project - Tetris/hardware/hardware/hardware.gen/sources_1/ip/clock_25MHz/clock_25MHz.xdc] for cell 'clock_25MHz_inst/inst'
+Parsing XDC File [C:/Users/coppe/Desktop/project - Tetris/hardware/hardware/hardware.srcs/constrs_1/new/basys3.xdc]
+Finished Parsing XDC File [C:/Users/coppe/Desktop/project - Tetris/hardware/hardware/hardware.srcs/constrs_1/new/basys3.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1408.223 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+14 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+INFO: [Common 17-600] The following parameters have non-default value.
+tcl.statsThreshold
+Command: opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7a35t'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 1408.223 ; gain = 0.000
+
+Starting Cache Timing Information Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Ending Cache Timing Information Task | Checksum: 2984bee52
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.196 . Memory (MB): peak = 1439.332 ; gain = 31.109
+
+Starting Logic Optimization Task
+
+Phase 1 Initialization
+
+Phase 1.1 Core Generation And Design Setup
+Phase 1.1 Core Generation And Design Setup | Checksum: 2984bee52
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1859.449 ; gain = 0.000
+
+Phase 1.2 Setup Constraints And Sort Netlist
+Phase 1.2 Setup Constraints And Sort Netlist | Checksum: 2984bee52
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 1859.449 ; gain = 0.000
+Phase 1 Initialization | Checksum: 2984bee52
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.012 . Memory (MB): peak = 1859.449 ; gain = 0.000
+
+Phase 2 Timer Update And Timing Data Collection
+
+Phase 2.1 Timer Update
+Phase 2.1 Timer Update | Checksum: 2984bee52
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.162 . Memory (MB): peak = 1859.449 ; gain = 0.000
+
+Phase 2.2 Timing Data Collection
+Phase 2.2 Timing Data Collection | Checksum: 2984bee52
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.175 . Memory (MB): peak = 1859.449 ; gain = 0.000
+Phase 2 Timer Update And Timing Data Collection | Checksum: 2984bee52
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.177 . Memory (MB): peak = 1859.449 ; gain = 0.000
+
+Phase 3 Retarget
+INFO: [Opt 31-1851] Number of loadless carry chains removed were: 0
+INFO: [Opt 31-1834] Total Chains To Be Transformed Were: 0 AND Number of Transformed insts Created are: 0
+INFO: [Opt 31-138] Pushed 1 inverter(s) to 6 load pin(s).
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 3 Retarget | Checksum: 1eb5fe290
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.265 . Memory (MB): peak = 1859.449 ; gain = 0.000
+Retarget | Checksum: 1eb5fe290
+INFO: [Opt 31-389] Phase Retarget created 0 cells and removed 1 cells
+INFO: [Opt 31-1021] In phase Retarget, 1 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 4 Constant propagation
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Phase 4 Constant propagation | Checksum: 28acc7417
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.326 . Memory (MB): peak = 1859.449 ; gain = 0.000
+Constant propagation | Checksum: 28acc7417
+INFO: [Opt 31-389] Phase Constant propagation created 0 cells and removed 0 cells
+
+Phase 5 Sweep
+INFO: [Constraints 18-11670] Building netlist checker database with flags, 0x8
+Done building netlist checker database: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1859.449 ; gain = 0.000
+INFO: [Constraints 18-11670] Building netlist checker database with flags, 0x8
+Done building netlist checker database: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1859.449 ; gain = 0.000
+Phase 5 Sweep | Checksum: 2395c6f24
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.411 . Memory (MB): peak = 1859.449 ; gain = 0.000
+Sweep | Checksum: 2395c6f24
+INFO: [Opt 31-389] Phase Sweep created 0 cells and removed 0 cells
+
+Phase 6 BUFG optimization
+Phase 6 BUFG optimization | Checksum: 2395c6f24
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.498 . Memory (MB): peak = 1859.449 ; gain = 0.000
+BUFG optimization | Checksum: 2395c6f24
+INFO: [Opt 31-662] Phase BUFG optimization created 0 cells of which 0 are BUFGs and removed 0 cells.
+
+Phase 7 Shift Register Optimization
+INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
+Phase 7 Shift Register Optimization | Checksum: 2395c6f24
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.506 . Memory (MB): peak = 1859.449 ; gain = 0.000
+Shift Register Optimization | Checksum: 2395c6f24
+INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
+
+Phase 8 Post Processing Netlist
+Phase 8 Post Processing Netlist | Checksum: 2395c6f24
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.525 . Memory (MB): peak = 1859.449 ; gain = 0.000
+Post Processing Netlist | Checksum: 2395c6f24
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
+
+Phase 9 Finalization
+
+Phase 9.1 Finalizing Design Cores and Updating Shapes
+Phase 9.1 Finalizing Design Cores and Updating Shapes | Checksum: 1d93dcc40
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.690 . Memory (MB): peak = 1859.449 ; gain = 0.000
+
+Phase 9.2 Verifying Netlist Connectivity
+
+Starting Connectivity Check Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.020 . Memory (MB): peak = 1859.449 ; gain = 0.000
+Phase 9.2 Verifying Netlist Connectivity | Checksum: 1d93dcc40
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.713 . Memory (MB): peak = 1859.449 ; gain = 0.000
+Phase 9 Finalization | Checksum: 1d93dcc40
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.714 . Memory (MB): peak = 1859.449 ; gain = 0.000
+Opt_design Change Summary
+=========================
+
+
+-------------------------------------------------------------------------------------------------------------------------
+|  Phase                        |  #Cells created  |  #Cells Removed  |  #Constrained objects preventing optimizations  |
+-------------------------------------------------------------------------------------------------------------------------
+|  Retarget                     |               0  |               1  |                                              1  |
+|  Constant propagation         |               0  |               0  |                                              0  |
+|  Sweep                        |               0  |               0  |                                              0  |
+|  BUFG optimization            |               0  |               0  |                                              0  |
+|  Shift Register Optimization  |               0  |               0  |                                              0  |
+|  Post Processing Netlist      |               0  |               0  |                                              0  |
+-------------------------------------------------------------------------------------------------------------------------
+
+
+Ending Logic Optimization Task | Checksum: 1d93dcc40
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.717 . Memory (MB): peak = 1859.449 ; gain = 0.000
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+INFO: [Pwropt 34-9] Applying IDT optimizations ...
+INFO: [Pwropt 34-10] Applying ODC optimizations ...
+
+
+Starting PowerOpt Patch Enables Task
+INFO: [Pwropt 34-162] WRITE_MODE attribute of 0 BRAM(s) out of a total of 30 has been updated to save power. Run report_power_opt to get a complete listing of the BRAMs updated.
+INFO: [Pwropt 34-201] Structural ODC has moved 0 WE to EN ports
+Number of BRAM Ports augmented: 0 newly gated: 26 Total Ports: 60
+Ending PowerOpt Patch Enables Task | Checksum: 262fcace4
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.147 . Memory (MB): peak = 1988.660 ; gain = 0.000
+Ending Power Optimization Task | Checksum: 262fcace4
+
+Time (s): cpu = 00:00:08 ; elapsed = 00:00:06 . Memory (MB): peak = 1988.660 ; gain = 129.211
+
+Starting Final Cleanup Task
+
+Starting Logic Optimization Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Ending Logic Optimization Task | Checksum: 205b6a825
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.476 . Memory (MB): peak = 1988.660 ; gain = 0.000
+Ending Final Cleanup Task | Checksum: 205b6a825
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1988.660 ; gain = 0.000
+
+Starting Netlist Obfuscation Task
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1988.660 ; gain = 0.000
+Ending Netlist Obfuscation Task | Checksum: 205b6a825
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1988.660 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Implementation
+43 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+INFO: [Common 17-600] The following parameters have non-default value.
+tcl.statsThreshold
+INFO: [Vivado 12-24828] Executing command : report_drc -file hardware_drc_opted.rpt -pb hardware_drc_opted.pb -rpx hardware_drc_opted.rpx
+Command: report_drc -file hardware_drc_opted.rpt -pb hardware_drc_opted.pb -rpx hardware_drc_opted.rpx
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file C:/Users/coppe/Desktop/project - Tetris/hardware/hardware/hardware.runs/impl_1/hardware_drc_opted.rpt.
+report_drc completed successfully
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Wrote PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1988.660 ; gain = 0.000
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1988.660 ; gain = 0.000
+Writing XDEF routing.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.020 . Memory (MB): peak = 1988.660 ; gain = 0.000
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.027 . Memory (MB): peak = 1988.660 ; gain = 0.000
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1988.660 ; gain = 0.000
+Wrote Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 1988.660 ; gain = 0.000
+Write Physdb Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.055 . Memory (MB): peak = 1988.660 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/coppe/Desktop/project - Tetris/hardware/hardware/hardware.runs/impl_1/hardware_opt.dcp' has been generated.
+Command: place_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7a35t'
+INFO: [Common 17-83] Releasing license: Implementation
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+Running DRC as a precondition to command place_design
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+INFO: [Place 30-611] Multithreading enabled for place_design using a maximum of 2 CPUs
+
+Starting Placer Task
+
+Phase 1 Placer Initialization
+
+Phase 1.1 Placer Initialization Netlist Sorting
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1988.660 ; gain = 0.000
+Phase 1.1 Placer Initialization Netlist Sorting | Checksum: 1cbc575fe
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1988.660 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1988.660 ; gain = 0.000
+
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device
+ERROR: [Place 30-58] IO placement is infeasible. Number of unplaced IO Ports (40) is greater than number of available pins (32).
+The following are banks with available pins: 
+ IO Group: 1 with : SioStd: LVCMOS18   VCCO = 1.8 Termination: 0  TermDir:  In   RangeId: 1  has only 32 sites available on device, but needs 37 sites.
+	Term: score[0]
+	Term: score[1]
+	Term: score[2]
+	Term: score[3]
+	Term: score[4]
+	Term: score[5]
+	Term: score[6]
+	Term: score[7]
+	Term: score[8]
+	Term: score[9]
+	Term: score[10]
+	Term: score[11]
+	Term: score[12]
+	Term: score[13]
+	Term: score[14]
+	Term: score[15]
+	Term: score[16]
+	Term: score[17]
+	Term: score[18]
+	Term: score[19]
+	Term: score[20]
+	Term: score[21]
+	Term: score[22]
+	Term: score[23]
+	Term: update[0]
+	Term: update[1]
+	Term: update[2]
+	Term: update[3]
+	Term: update[4]
+	Term: update[5]
+	Term: update[6]
+	Term: update[7]
+	Term: update[8]
+	Term: update[9]
+	Term: update[10]
+	Term: update[11]
+	Term: nieuw
+
+
+Resolution: Consider using Xilinx part with greater number of IO pins
+ERROR: [Place 30-374] IO placer failed to find a solution
+Below is the partial placement that can be analyzed to see if any constraint modifications will make the IO placement problem easier to solve.
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                     IO Placement : Bank Stats                                                                           |
++----+-------+-------+------------------------------------------------------------------------+------------------------------------------+--------+--------+--------+-----+
+| Id | Pins  | Terms |                               Standards                                |                IDelayCtrls               |  VREF  |  VCCO  |   VR   | DCI |
++----+-------+-------+------------------------------------------------------------------------+------------------------------------------+--------+--------+--------+-----+
+|  0 |     0 |     0 |                                                                        |                                          |        |        |        |     |
+| 14 |    50 |    14 | LVCMOS33(14)                                                           |                                          |        |  +3.30 |    YES |     |
+| 16 |    12 |     0 |                                                                        |                                          |        |        |        |     |
+| 34 |    24 |     2 | LVCMOS33(2)                                                            |                                          |        |  +3.30 |    YES |     |
+| 35 |    20 |     0 |                                                                        |                                          |        |        |        |     |
++----+-------+-------+------------------------------------------------------------------------+------------------------------------------+--------+--------+--------+-----+
+|    |   106 |    16 |                                                                        |                                          |        |        |        |     |
++----+-------+-------+------------------------------------------------------------------------+------------------------------------------+--------+--------+--------+-----+
+
+IO Placement:
++--------+----------------------+-----------------+----------------------+----------------------+----------------------+
+| BankId |             Terminal | Standard        | Site                 | Pin                  | Attributes           |
++--------+----------------------+-----------------+----------------------+----------------------+----------------------+
+| 14     | blue[0]              | LVCMOS33        | IOB_X0Y32            | N18                  |                      |
+|        | blue[1]              | LVCMOS33        | IOB_X0Y34            | L18                  |                      |
+|        | blue[2]              | LVCMOS33        | IOB_X0Y33            | K18                  |                      |
+|        | blue[3]              | LVCMOS33        | IOB_X0Y35            | J18                  |                      |
+|        | green[0]             | LVCMOS33        | IOB_X0Y36            | J17                  |                      |
+|        | green[1]             | LVCMOS33        | IOB_X0Y40            | H17                  |                      |
+|        | green[2]             | LVCMOS33        | IOB_X0Y39            | G17                  |                      |
+|        | green[3]             | LVCMOS33        | IOB_X0Y49            | D17                  |                      |
+|        | hsync                | LVCMOS33        | IOB_X0Y30            | P19                  |                      |
+|        | red[0]               | LVCMOS33        | IOB_X0Y41            | G19                  |                      |
+|        | red[1]               | LVCMOS33        | IOB_X0Y42            | H19                  |                      |
+|        | red[2]               | LVCMOS33        | IOB_X0Y37            | J19                  | *                    |
+|        | red[3]               | LVCMOS33        | IOB_X0Y31            | N19                  |                      |
+|        | vsync                | LVCMOS33        | IOB_X0Y29            | R19                  |                      |
++--------+----------------------+-----------------+----------------------+----------------------+----------------------+
+| 34     | clk                  | LVCMOS33        | IOB_X1Y26            | W5                   |                      |
+|        | reset                | LVCMOS33        | IOB_X1Y48            | R2                   |                      |
++--------+----------------------+-----------------+----------------------+----------------------+----------------------+
+
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device | Checksum: 13c3b1016
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.316 . Memory (MB): peak = 1988.660 ; gain = 0.000
+Phase 1 Placer Initialization | Checksum: 13c3b1016
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.318 . Memory (MB): peak = 1988.660 ; gain = 0.000
+ERROR: [Place 30-99] Placer failed with error: 'IO Clock Placer failed'
+Please review all ERROR, CRITICAL WARNING, and WARNING messages during placement to understand the cause for failure.
+Ending Placer Task | Checksum: 13c3b1016
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.319 . Memory (MB): peak = 1988.660 ; gain = 0.000
+60 Infos, 0 Warnings, 0 Critical Warnings and 4 Errors encountered.
+place_design failed
+ERROR: [Common 17-69] Command failed: Placer could not place all instances
+INFO: [Common 17-206] Exiting Vivado at Sun Dec  7 21:24:32 2025...

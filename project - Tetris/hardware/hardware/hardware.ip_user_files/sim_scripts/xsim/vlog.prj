@@ -1,0 +1,20 @@
+sv xpm -i "../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef" --include "../../ipstatic" \
+"C:/Xilinx/2025.1/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv" \
+"C:/Xilinx/2025.1/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv" \
+
+verilog xil_defaultlib -i "../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef" --include "../../ipstatic" \
+"../../../hardware.gen/sources_1/ip/clock_25MHz/clock_25MHz_clk_wiz.v" \
+"../../../hardware.gen/sources_1/ip/clock_25MHz/clock_25MHz.v" \
+
+verilog blk_mem_gen_v8_4_11 -i "../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef" --include "../../ipstatic" \
+"../../ipstatic/simulation/blk_mem_gen_v8_4.v" \
+
+verilog xil_defaultlib -i "../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef" --include "../../ipstatic" \
+"../../../hardware.gen/sources_1/ip/block_rom/sim/block_rom.v" \
+"../../../hardware.gen/sources_1/ip/numbers/sim/numbers.v" \
+"../../../hardware.gen/sources_1/ip/background/sim/background.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

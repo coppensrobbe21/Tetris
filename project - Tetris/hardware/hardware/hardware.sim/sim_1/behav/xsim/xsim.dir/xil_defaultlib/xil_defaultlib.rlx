@@ -1,0 +1,22 @@
+0.7
+2020.2
+May 22 2025
+00:13:55
+Y:/Soc/project - Tetris/hardware/hardware/hardware.gen/sources_1/ip/clock_25MHz/clock_25MHz.v,1762272041,verilog,,,,clock_25MHz,,,../../../../hardware.ip_user_files/ipstatic;C:/Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+Y:/Soc/project - Tetris/hardware/hardware/hardware.gen/sources_1/ip/clock_25MHz/clock_25MHz_clk_wiz.v,1762272041,verilog,,Y:/Soc/project - Tetris/hardware/hardware/hardware.gen/sources_1/ip/clock_25MHz/clock_25MHz.v,,clock_25MHz_clk_wiz,,,../../../../hardware.ip_user_files/ipstatic;C:/Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+Y:/Soc/project - Tetris/hardware/hardware/hardware.sim/sim_1/behav/xsim/glbl.v,1741209010,verilog,,,,glbl,,,,,,,,
+Y:/Soc/project - Tetris/hardware/hardware/hardware.srcs/sim_1/new/LFSR_tb.vhd,1763212333,vhdl,,,,lfsr_tb,,,,,,,,
+Y:/Soc/project - Tetris/hardware/hardware/hardware.srcs/sim_1/new/PRBS_tb.vhd,1763320775,vhdl,,,,prbs_tb,,,,,,,,
+Y:/Soc/project - Tetris/hardware/hardware/hardware.srcs/sim_1/new/display_tb.vhd,1763469344,vhdl,,,,display_tb,,,,,,,,
+Y:/Soc/project - Tetris/hardware/hardware/hardware.srcs/sim_1/new/input_movement_tb.vhd,1763410661,vhdl,,,,input_movement_tb,,,,,,,,
+Y:/Soc/project - Tetris/hardware/hardware/hardware.srcs/sim_1/new/speed_tb.vhd,1762278400,vhdl,,,,speed_tb,,,,,,,,
+Y:/Soc/project - Tetris/hardware/hardware/hardware.srcs/sources_1/new/FSM.vhd,1762272456,vhdl,,,,fsm,,,,,,,,
+Y:/Soc/project - Tetris/hardware/hardware/hardware.srcs/sources_1/new/LFSR.vhd,1763322141,vhdl,,,,lfsr,,,,,,,,
+Y:/Soc/project - Tetris/hardware/hardware/hardware.srcs/sources_1/new/PRBS.vhd,1763218496,vhdl,,,,prbs,,,,,,,,
+Y:/Soc/project - Tetris/hardware/hardware/hardware.srcs/sources_1/new/display.vhd,1763469344,vhdl,,,,display,,,,,,,,
+Y:/Soc/project - Tetris/hardware/hardware/hardware.srcs/sources_1/new/game_logic.vhd,1762272487,vhdl,,,,game_logic,,,,,,,,
+Y:/Soc/project - Tetris/hardware/hardware/hardware.srcs/sources_1/new/hardware.vhd,1762272263,vhdl,,,,hardware,,,,,,,,
+Y:/Soc/project - Tetris/hardware/hardware/hardware.srcs/sources_1/new/input_movement.vhd,1763410255,vhdl,,,,input_movement,,,,,,,,
+Y:/Soc/project - Tetris/hardware/hardware/hardware.srcs/sources_1/new/movement.vhd,1762264438,vhdl,,,,movement,,,,,,,,
+Y:/Soc/project - Tetris/hardware/hardware/hardware.srcs/sources_1/new/rotation.vhd,1762272399,vhdl,,,,rotation,,,,,,,,
+Y:/Soc/project - Tetris/hardware/hardware/hardware.srcs/sources_1/new/speed.vhd,1762278225,vhdl,,,,speed,,,,,,,,

@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Sun Dec  7 14:23:09 2025
+# Process ID         : 10364
+# Current directory  : y:/Soc/project - Tetris/block_design/block_design/block_design.tmp/tetris_hardware_v1_0_project/tetris_hardware_v1_0_project.runs/background_synth_1
+# Command line       : vivado.exe -log background.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source background.tcl
+# Log file           : y:/Soc/project - Tetris/block_design/block_design/block_design.tmp/tetris_hardware_v1_0_project/tetris_hardware_v1_0_project.runs/background_synth_1/background.vds
+# Journal file       : y:/Soc/project - Tetris/block_design/block_design/block_design.tmp/tetris_hardware_v1_0_project/tetris_hardware_v1_0_project.runs/background_synth_1\vivado.jou
+# Running On         : XANDERDESAE6EEE
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : Intel(R) Core(TM) i9-9880H CPU @ 2.30GHz
+# CPU Frequency      : 2304 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 4
+# Host memory        : 6422 MB
+# Swap memory        : 11879 MB
+# Total Virtual      : 18302 MB
+# Available Virtual  : 4954 MB
+#-----------------------------------------------------------
+source background.tcl -notrace

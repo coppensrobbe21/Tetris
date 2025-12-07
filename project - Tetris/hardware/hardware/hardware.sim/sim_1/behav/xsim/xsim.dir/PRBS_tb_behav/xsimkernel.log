@@ -1,0 +1,7 @@
+Running: xsim.dir/PRBS_tb_behav/xsimk.exe -simmode gui -wdb PRBS_tb_behav.wdb -simrunnum 0 -socket 58564
+Design successfully loaded
+Design Loading Memory Usage: 10720 KB (Peak: 10720 KB)
+Design Loading CPU Usage: 77 ms
+Simulation completed
+Simulation Memory Usage: 11344 KB (Peak: 11344 KB)
+Simulation CPU Usage: 124 ms
